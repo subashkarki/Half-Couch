@@ -8,7 +8,7 @@
   /* ---------- storage ---------- */
   function load(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
-  var ticks = load("hc-ticks-2027-revised", {});
+  var ticks = load("hc-ticks-2027-restart", {});
   var t5k = load("hc-5k", 1756);
   var voiceURI = load("hc-voice", "");
   var offlineStatus = 'Checking offline download…';
@@ -42,7 +42,7 @@
   function spokenPace(p) { p = Math.round(p); var m = Math.floor(p / 60), s = p % 60; return m + " " + (s ? (s < 10 ? "oh " + s : s) : "minutes") + " per kilometre"; }
   function paces() { return pacesFrom5k(t5k); }
   var today = new Date(); today.setHours(0, 0, 0, 0);
-  var curWeek = Math.min(23, Math.max(0, Math.floor((RunCore.dayNumber(today) - RunCore.dayNumber(START)) / 7)));
+  var curWeek = Math.min(WEEKS.length - 1, Math.max(0, Math.floor((RunCore.dayNumber(today) - RunCore.dayNumber(START)) / 7)));
   var viewWeek = curWeek;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
@@ -94,17 +94,17 @@
       '<div style="display:flex;justify-content:space-between;align-items:end;gap:10px">' +
       '<h1>Week ' + (viewWeek + 1) + '</h1><div style="display:flex;gap:6px;margin-bottom:12px">' +
       '<button class="ghost" data-wk="-1" aria-label="Previous week"' + (viewWeek === 0 ? " disabled" : "") + '>\u2039</button>' +
-      '<button class="ghost" data-wk="1" aria-label="Next week"' + (viewWeek === 23 ? " disabled" : "") + '>\u203a</button></div></div>' +
+      '<button class="ghost" data-wk="1" aria-label="Next week"' + (viewWeek === WEEKS.length - 1 ? " disabled" : "") + '>\u203a</button></div></div>' +
       '<p class="muted">' + esc(w.focus) + (viewWeek === curWeek ? (before ? ". Starts " + fmtDate(START) : ". This week") : "") +
       (w.nike ? ". Nike phase: these are Nike\u2019s own sessions, so you can also run them with the matching NRC guided run." : ".") + '</p>' +
       '<p class="muted">Runs: Tuesday speed, Thursday easy (optional in weeks 1–4, building to 60 min), Saturday parkrun kept easy, and the long run on Sunday. Wednesday: gentle strength. Monday and Friday: rest.</p>' + weekSessions(viewWeek);
   }
 
   function renderPlan() {
-    var c = counts(), html = '<h1>All 24 weeks</h1>';
+    var c = counts(), html = '<h1>All ' + WEEKS.length + ' weeks</h1>';
     WEEKS.forEach(function (w, i) {
-      if (i === 0) html += '<div class="phase">Base build: weeks 1 to 10</div>';
-      if (i === 10) html += '<div class="phase">Race build: weeks 11 to 24</div>';
+      if (i === 0) html += '<div class="phase">Restart: weeks 1 to 6</div>';
+      if (i === 6) html += '<div class="phase">Race build: weeks 7 to 12</div>';
       var p = c.per[i];
       html += '<details class="week' + (i === curWeek ? " now" : "") + '"' + (i === curWeek ? " open" : "") + '><summary><span class="wk">' + (i + 1) + '</span>' +
         '<span class="wmeta"><b>' + esc(w.focus) + '</b><span>From ' + fmtDate(addDays(START, i * 7)) + '</span></span>' +
@@ -143,7 +143,7 @@
       '<div class="card"><h3>Phone GPS · app must stay visible</h3><label class="check option"><input type="checkbox" id="gpsToggle"' + (gpsOn ? ' checked' : '') + '> Show phone pace and distance; announce kilometres</label><p class="muted">Measured phone GPS, not Watch data. If GPS drops, distance goals wait. With GPS off, use your Watch and manually confirm distance with Next.</p></div>' +
       '<div class="card"><h3>Optional pace alerts</h3><p>Leave blank for effort-based training. These are your chosen limits, not a personalised prescription. Alerts are disabled for strides and recoveries.</p><div class="pace-inputs"><label>Fast edge /km<input id="paceFast" placeholder="6:30" inputmode="decimal" value="' + esc(paceFastText) + '"></label><label>Slow edge /km<input id="paceSlow" placeholder="8:00" inputmode="decimal" value="' + esc(paceSlowText) + '"></label></div><p id="paceValidation" role="status"></p></div>' +
       '<div class="card"><h3>Voice in your AirPods</h3><select id="voice" aria-label="Coaching voice"></select><div class="s-actions"><button class="go" id="testVoice">Test voice</button></div><p class="muted">Local voices are labelled. Audio follows your phone’s output. Music mixing varies by iOS and audio app; test it before running.</p></div>' +
-      '<div class="card"><h3>Calendar · 121 sessions and reminders</h3><p>Calendar entries show the plan, not live workout metrics. All-day entries let you choose your own start times. Saturday is parkrun morning.</p><div class="s-actions"><a class="go" href="' + ics.replace(/^https?:/, 'webcal:') + '">Subscribe</a><a class="ghost" href="' + ics + '" download>Download calendar</a></div><p class="muted">Subscribed calendars are read-only and refresh on your calendar app’s schedule. Import the download into a separate calendar if you want editable times. Replace an older imported training calendar to avoid duplicates; keep unrelated calendars.</p></div>' +
+      '<div class="card"><h3>Calendar · 60 sessions and reminders</h3><p>Calendar entries show the plan, not live workout metrics. All-day entries let you choose your own start times. Saturday is parkrun morning.</p><div class="s-actions"><a class="go" href="' + ics.replace(/^https?:/, 'webcal:') + '">Subscribe</a><a class="ghost" href="' + ics + '" download>Download calendar</a></div><p class="muted">Subscribed calendars are read-only and refresh on your calendar app’s schedule. Import the download into a separate calendar if you want editable times. Replace an older imported training calendar to avoid duplicates; keep unrelated calendars.</p></div>' +
       '<div class="card"><h3>Web coaching limits</h3><p>Keep this app visible and the screen awake. Touch guard blocks accidental touches; it does not unlock background tracking. Locking the phone or switching apps pauses this coach. GPS gaps are not counted. Use Apple Workout or NRC for dependable belt-running guidance.</p><p>Completion ticks are stored only in this browser. Old-plan ticks remain saved under their original key and have not been applied to different sessions.</p><button class="ghost" id="resetTicks">Clear revised-plan ticks</button></div>';
     fillVoices(); validatePace();
   }
@@ -168,7 +168,7 @@
 
   document.querySelector("main").addEventListener("change", function (e) {
     var t = e.target;
-    if (t.dataset.tick) { if (t.checked) ticks[t.dataset.tick] = 1; else delete ticks[t.dataset.tick]; save("hc-ticks-2027-revised", ticks); renderWeek(); renderPlan(); }
+    if (t.dataset.tick) { if (t.checked) ticks[t.dataset.tick] = 1; else delete ticks[t.dataset.tick]; save("hc-ticks-2027-restart", ticks); renderWeek(); renderPlan(); }
     if (t.id === "gpsToggle") { gpsOn = t.checked; save("hc-gps", gpsOn); }
     if (t.id === "voice") { voiceURI = t.value; save("hc-voice", voiceURI); }
   });
@@ -194,9 +194,9 @@
     else if (b.dataset.watch) { var wp=b.dataset.watch.split(":"); watchSetup(+wp[0], wp[1]); }
     else if (b.id === "demo") startRun(-1, "demo");
     else if (b.dataset.learn) { show("learn"); var el = document.getElementById("learn-" + b.dataset.learn); if (el) el.scrollIntoView(); }
-    else if (b.dataset.wk) { viewWeek = Math.min(23, Math.max(0, viewWeek + (+b.dataset.wk))); renderWeek(); }
+    else if (b.dataset.wk) { viewWeek = Math.min(WEEKS.length - 1, Math.max(0, viewWeek + (+b.dataset.wk))); renderWeek(); }
     else if (b.id === "testVoice") { unlockAudio(); say("Hi Subash. This is your coach. If you can hear this, your audio output works. Test the demo offline too.", true); beep(true); }
-    else if (b.id === "resetTicks") { if (confirm("Clear every tick in the plan?")) { ticks = {}; save("hc-ticks-2027-revised", ticks); renderAll(); } }
+    else if (b.id === "resetTicks") { if (confirm("Clear every tick in the plan?")) { ticks = {}; save("hc-ticks-2027-restart", ticks); renderAll(); } }
   });
 
   /* ---------- audio ---------- */
@@ -409,7 +409,7 @@
     var run = R.run, id = "w" + R.i + "-" + R.key, dist = gpsDist();
     if (complete && R.skipped) complete=confirm("Some steps were skipped. Mark this session complete anyway?");
     if (complete) {
-      if(R.i>=0) ticks[id] = 1; save("hc-ticks-2027-revised", ticks); beep(true);
+      if(R.i>=0) ticks[id] = 1; save("hc-ticks-2027-restart", ticks); beep(true);
       say((message || "Session complete. Well done.") + (dist > 500 ? " " + (dist / 1000).toFixed(1) + " kilometres." : ""), true);
     }
     if (wakeLock) { try { wakeLock.release(); } catch (e) {} wakeLock = null; }
@@ -450,7 +450,7 @@
     if (!R) return;
     if (!confirm("End this run now?")) return;
     var markDone = confirm("Mark this session as done?");
-    if (markDone && R.i>=0) { ticks["w" + R.i + "-" + R.key] = 1; save("hc-ticks-2027-revised", ticks); }
+    if (markDone && R.i>=0) { ticks["w" + R.i + "-" + R.key] = 1; save("hc-ticks-2027-restart", ticks); }
     if (window.speechSynthesis) speechSynthesis.cancel();
     finish(false);
   });
