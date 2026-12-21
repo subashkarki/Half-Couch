@@ -57,7 +57,7 @@
     var id = "w" + i + "-" + key, date = addDays(START, i * 7 + DAYS[key]), done = !!ticks[id];
     var mins = run.steps ? Math.round(runSeconds(run) / 60) : 0;
     var learn = (run.learn || []).filter(function (k) { return k !== "easy" && k !== "long"; })
-      .map(function (k) { return '<button class="chip" data-learn="' + k + '">' + (k === "hills" || k === "intervals" ? "What are " : "What\u2019s ") + (k === "timetrial" ? "a time trial" : k === "goal" ? "goal pace" : k === "hills" ? "hill repeats" : k === "intervals" ? "intervals" : k === "progression" ? "a progression run" : k === "tempo" ? "tempo" : k === "fartlek" ? "fartlek" : "a stride") + "?</button>"; }).join("");
+      .map(function (k) { return '<button class="chip" data-learn="' + k + '">' + (k === "gel" ? "When do I take " : k === "hills" || k === "intervals" ? "What are " : "What\u2019s ") + (k === "timetrial" ? "a time trial" : k === "goal" ? "goal pace" : k === "hills" ? "hill repeats" : k === "intervals" ? "intervals" : k === "progression" ? "a progression run" : k === "tempo" ? "tempo" : k === "fartlek" ? "fartlek" : k === "gel" ? "gels" : "a stride") + "?</button>"; }).join("");
     return '<article class="session ' + run.type + (done ? " is-done" : "") + '">' +
       '<div class="s-top"><div><div class="s-day">' + fmtDate(date) + (key === "sat" ? ", morning" : "") + '</div>' +
       '<div class="s-title">' + esc(run.title) + (run.opt ? ' <span class="opt">optional</span>' : "") + '</div></div>' +
@@ -290,7 +290,7 @@
     var steps = run.steps.map(function (s) { return Object.assign({}, s, { dur: stepSeconds(s, p) }); });
     var total = steps.reduce(function (a, s) { return a + s.dur; }, 0);
     R = { i: i, key: key, run: run, steps: steps, total: total, t0: Date.now(), paused: null, pausedTotal: 0,
-      idx: -1, stepT0: 0, stepD0: 0, cues: [], p: p, lastKm: 0, kmT: 0, lastCheck: 0, lastCue: 0, lastOk: 0, off: "", offN: 0, distanceMode: gpsOn && navigator.geolocation ? "gps" : "manual", lastTick:Date.now(), lastFuel:0, skipped:false, pauseReason:"", audioError:"", wakeStatus:"Requesting screen wake lock…" };
+      idx: -1, stepT0: 0, stepD0: 0, cues: [], p: p, lastKm: 0, kmT: 0, lastCheck: 0, lastCue: 0, lastOk: 0, off: "", offN: 0, distanceMode: gpsOn && navigator.geolocation ? "gps" : "manual", lastTick:Date.now(), lastFuel:0, lastFuelWarn:0, skipped:false, pauseReason:"", audioError:"", wakeStatus:"Requesting screen wake lock…" };
     R.lastResume=Date.now();
     gpsStart();
     $("rTitle").textContent = run.title;
@@ -372,9 +372,14 @@
         R.lastKm=Math.floor(dist/1000);
         say('Distance '+(dist/1000).toFixed(2)+' kilometres.'+(pace ? ' Current pace '+spokenPace(pace)+'.' : ''));
       }
+      // Gel cues every 40 minutes on fuel runs, with a 2-minute heads-up.
+      if(R.run.fuel && e>=2280 && Math.floor((e+120)/2400)>R.lastFuelWarn) {
+        R.lastFuelWarn=Math.floor((e+120)/2400);
+        say('Gel in two minutes. Get it out and ready.');
+      }
       if(R.run.fuel && e>=2400 && Math.floor(e/2400)>R.lastFuel) {
         R.lastFuel=Math.floor(e/2400);
-        say('Fuelling reminder. If this run is lasting seventy five minutes or more, follow the food and drink routine you practised.');
+        say('Gel time. Take gel ' + R.lastFuel + ' now. It\u2019s isotonic, so no water needed. Keep moving easy while you take it.');
       }
       coach(s, inT);
     }

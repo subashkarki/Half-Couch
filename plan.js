@@ -578,7 +578,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "Long run — 10 km easy",
-        "how": "Run 10 km at conversational effort, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.",
+        "how": "GEL PRACTICE (first try): about 70 minutes, so take ONE gel at 40 minutes — Half Coach tells you when. SiS GO Isotonic needs no water. This run is about testing your stomach, not needing the energy.\n\nRun 10 km at conversational effort, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.",
         "type": "long",
         "steps": [
           {
@@ -590,7 +590,8 @@ var WEEKS = [
           }
         ],
         "learn": [
-          "long"
+          "long",
+          "gel"
         ],
         "date": "2027-01-24",
         "fuel": true
@@ -937,7 +938,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "Long run — 12 km easy",
-        "how": "Run 12 km at conversational effort, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
+        "how": "GEL PRACTICE: about 85 minutes. Gel 1 at 40 minutes, and gel 2 at 80 minutes only if you’re still going. Half Coach tells you when. Use SiS GO Isotonic, the gel you’ll race with.\n\nRun 12 km at conversational effort, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
         "type": "long",
         "steps": [
           {
@@ -949,7 +950,8 @@ var WEEKS = [
           }
         ],
         "learn": [
-          "long"
+          "long",
+          "gel"
         ],
         "date": "2027-02-07",
         "fuel": true
@@ -1043,7 +1045,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "Long run — 14 km, last 2 at race pace",
-        "how": "Run 14 km: the first 12 at conversational effort, then the last 2 km at race pace (5:41 /km). The easy part stays, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
+        "how": "GEL PRACTICE: about 1h40. Gel 1 at 40 minutes, gel 2 at 80 minutes. Half Coach gives a 2-minute heads-up, then says when. SiS GO Isotonic needs no water, so just take it on the move.\n\nRun 14 km: the first 12 at conversational effort, then the last 2 km at race pace (5:41 /km). The easy part stays, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
         "type": "long",
         "steps": [
           {
@@ -1063,7 +1065,8 @@ var WEEKS = [
         ],
         "learn": [
           "long",
-          "goal"
+          "goal",
+          "gel"
         ],
         "date": "2027-02-14",
         "fuel": true
@@ -1169,7 +1172,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "Long run — 16 km, last 3 at race pace",
-        "how": "Run 16 km: the first 13 at conversational effort, then the last 3 km at race pace (5:41 /km). The easy part stays, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish. Stop at 2 hours 15 minutes if you reach that before the distance; do not speed up to reach the distance.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
+        "how": "GEL PRACTICE: about 1h50. Gel 1 at 40 minutes, gel 2 at 80 minutes. Carry them where you’ll carry them on race day.\n\nRun 16 km: the first 13 at conversational effort, then the last 3 km at race pace (5:41 /km). The easy part stays, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish. Stop at 2 hours 15 minutes if you reach that before the distance; do not speed up to reach the distance.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
         "type": "long",
         "steps": [
           {
@@ -1189,7 +1192,8 @@ var WEEKS = [
         ],
         "learn": [
           "long",
-          "goal"
+          "goal",
+          "gel"
         ],
         "date": "2027-02-21",
         "timeCap": 8100,
@@ -1308,7 +1312,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "Long run — 18 km, last 3 at race pace",
-        "how": "Run 18 km: the first 15 at conversational effort, then the last 3 km at race pace (5:41 /km). The easy part stays, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish. Stop at 2 hours 15 minutes if you reach that before the distance; do not speed up to reach the distance.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
+        "how": "GEL PRACTICE — RACE REHEARSAL: about 2 hours. Gels at 40, 80 and 120 minutes if you’re still out. Same gels, same breakfast, same kit as race day.\n\nRun 18 km: the first 15 at conversational effort, then the last 3 km at race pace (5:41 /km). The easy part stays, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish. Stop at 2 hours 15 minutes if you reach that before the distance; do not speed up to reach the distance.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
         "type": "long",
         "steps": [
           {
@@ -1328,7 +1332,8 @@ var WEEKS = [
         ],
         "learn": [
           "long",
-          "goal"
+          "goal",
+          "gel"
         ],
         "date": "2027-02-28",
         "timeCap": 8100,
@@ -1440,7 +1445,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "Long run — 12 km easy",
-        "how": "Run 12 km at conversational effort, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
+        "how": "GEL PRACTICE: about 85 minutes. Gel 1 at 40 minutes, gel 2 at 80 minutes if still running. Last chance to confirm everything sits well.\n\nRun 12 km at conversational effort, about 2–4 out of 10. Start slower than you think necessary. Planned walking breaks are fine. Sunday long run. Distance is the complete session, including the gentle opening and finish.\nOnly progress if last week felt manageable and recovery is normal. Repeat or shorten a week when needed. Never make up missed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes or longer: practise familiar carbohydrate, starting around 30 g/hour and adjusting for tolerance. For example, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes thereafter. Check product labels and follow water instructions; count carbohydrate from drinks too. This is practice, not a reason to extend the run. Plan water access and adjust drinking to thirst, conditions and your experience; do not force fluids.\n\nSummer preparation: choose an earlier/cooler time where practical, plan water access, and use comfortable effort rather than chasing pace in the heat. Check UV and use sun protection, including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen, a hat and suitable clothing help; reapply as directed.",
         "type": "long",
         "steps": [
           {
@@ -1452,7 +1457,8 @@ var WEEKS = [
           }
         ],
         "learn": [
-          "long"
+          "long",
+          "gel"
         ],
         "date": "2027-03-07",
         "fuel": true
@@ -1545,7 +1551,7 @@ var WEEKS = [
       },
       "sun": {
         "title": "RACE DAY — Hamilton Half Marathon, 8:00am",
-        "how": "Sunday 14 March 2027. Start comfortably; use your rehearsed run/walk strategy if helpful. Use familiar shoes, breakfast and fuelling. Start 8:00am at Hamilton Gardens, Hamilton. Check the organiser’s website for registration, race-pack pickup and any changes. The calendar entry is not a race registration.\n\nHold back over the opening kilometres, using comfortable effort rather than following faster runners. Use only the food, drink and run/walk pattern rehearsed in training. Confirm the organiser’s aid-station locations, available supplies and cutoff beforehand.",
+        "how": "GELS ON RACE DAY: gel 1 at 40 minutes, gel 2 at 80 minutes — Half Coach tells you when, with a 2-minute heads-up. Optional gel 3 around 1:50 only if you practised taking three. SiS GO Isotonic needs no water, so take it on time rather than waiting for a drink station. Still drink to thirst at the stations. Only use the gel you trained with.\n\nSunday 14 March 2027. Start comfortably; use your rehearsed run/walk strategy if helpful. Use familiar shoes, breakfast and fuelling. Start 8:00am at Hamilton Gardens, Hamilton. Check the organiser’s website for registration, race-pack pickup and any changes. The calendar entry is not a race registration.\n\nHold back over the opening kilometres, using comfortable effort rather than following faster runners. Use only the food, drink and run/walk pattern rehearsed in training. Confirm the organiser’s aid-station locations, available supplies and cutoff beforehand.",
         "type": "race",
         "steps": [
           {
@@ -1557,14 +1563,17 @@ var WEEKS = [
           }
         ],
         "learn": [
-          "easy"
+          "easy",
+          "gel"
         ],
-        "date": "2027-03-14"
+        "date": "2027-03-14",
+        "fuel": true
       }
     }
   }
 ];
 var LEARN = {
+  gel: ["Running gels","Quick carbohydrate to keep your energy up on runs over about 75 minutes. Take one every 40 minutes. Isotonic gels like SiS GO need no water. Practise in training so race day holds no surprises: same brand, same timing. Some contain caffeine; try those in training first too.",],
   intervals: ["Intervals","Set chunks of faster running with easy jogging in between. “6 × 2 min at 5K pace” means 2 minutes hard, recover, repeat 6 times. Run the first rep no faster than the last."],
   tempo: ["Tempo","Comfortably hard: you could say a few words but not chat. It teaches your body to hold a strong pace for longer, which is exactly what a sub-2 half needs."],
   hills: ["Hill repeats","Run up a short, steady hill for the set time with short quick steps and strong arms, then jog or walk down to recover. Builds strength with less pounding than flat speed work."],

@@ -370,18 +370,21 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:W05: Long run — 10 km easy
-DESCRIPTION:Run 10 km at conversational effort\, about 2–4 out of 10. Sta
- rt slower than you think necessary. Planned walking breaks are fine. Sunda
- y long run. Distance is the complete session\, including the gentle openin
- g and finish.\nOnly progress if last week felt manageable and recovery is 
- normal. Repeat or shorten a week when needed. Never make up missed kilomet
- res.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes o
- r longer: practise familiar carbohydrate\, starting around 30 g/hour and a
- djusting for tolerance. For example\, a gel containing 20 g carbohydrate a
- t 40 minutes and every 40 minutes thereafter. Check product labels and fol
- low water instructions\; count carbohydrate from drinks too. This is pract
- ice\, not a reason to extend the run. Plan water access and adjust drinkin
- g to thirst\, conditions and your experience\; do not force fluids.
+DESCRIPTION:GEL PRACTICE (first try): about 70 minutes\, so take ONE gel at
+  40 minutes — Half Coach tells you when. SiS GO Isotonic needs no water.
+  This run is about testing your stomach\, not needing the energy.\n\nRun 1
+ 0 km at conversational effort\, about 2–4 out of 10. Start slower than y
+ ou think necessary. Planned walking breaks are fine. Sunday long run. Dist
+ ance is the complete session\, including the gentle opening and finish.\nO
+ nly progress if last week felt manageable and recovery is normal. Repeat o
+ r shorten a week when needed. Never make up missed kilometres.\n\nFuelling
+  rehearsal if this run will last roughly 75–90 minutes or longer: practi
+ se familiar carbohydrate\, starting around 30 g/hour and adjusting for tol
+ erance. For example\, a gel containing 20 g carbohydrate at 40 minutes and
+  every 40 minutes thereafter. Check product labels and follow water instru
+ ctions\; count carbohydrate from drinks too. This is practice\, not a reas
+ on to extend the run. Plan water access and adjust drinking to thirst\, co
+ nditions and your experience\; do not force fluids.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -461,10 +464,9 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:W07: Fartlek: 8 × (2 min at 10K pace\, 1 min easy)
-DESCRIPTION:Christmas week. 10 min easy\, 8 × 2 minutes at 10K effort with
-  1 minute easy between\, 10 min easy.\nIf you’re not recovered\, swap it
-  for 30 minutes easy. Don’t add extra sessions to make up for a missed o
- ne.
+DESCRIPTION:10 min easy\, 8 × 2 minutes at 10K effort with 1 minute easy b
+ etween\, 10 min easy.\nIf you’re not recovered\, swap it for 30 minutes 
+ easy. Don’t add extra sessions to make up for a missed one.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -524,23 +526,25 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:W07: Long run — 12 km easy
-DESCRIPTION:Run 12 km at conversational effort\, about 2–4 out of 10. Sta
- rt slower than you think necessary. Planned walking breaks are fine. Sunda
- y long run. Distance is the complete session\, including the gentle openin
- g and finish.\nOnly progress if last week felt manageable and recovery is 
- normal. Repeat or shorten a week when needed. Never make up missed kilomet
- res.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes o
- r longer: practise familiar carbohydrate\, starting around 30 g/hour and a
- djusting for tolerance. For example\, a gel containing 20 g carbohydrate a
- t 40 minutes and every 40 minutes thereafter. Check product labels and fol
- low water instructions\; count carbohydrate from drinks too. This is pract
- ice\, not a reason to extend the run. Plan water access and adjust drinkin
- g to thirst\, conditions and your experience\; do not force fluids.\n\nSum
- mer preparation: choose an earlier/cooler time where practical\, plan wate
- r access\, and use comfortable effort rather than chasing pace in the heat
- . Check UV and use sun protection\, including on cloudy days. Broad-spectr
- um water-resistant SPF30+ sunscreen\, a hat and suitable clothing help\; r
- eapply as directed.
+DESCRIPTION:GEL PRACTICE: about 85 minutes. Gel 1 at 40 minutes\, and gel 2
+  at 80 minutes only if you’re still going. Half Coach tells you when. Us
+ e SiS GO Isotonic\, the gel you’ll race with.\n\nRun 12 km at conversati
+ onal effort\, about 2–4 out of 10. Start slower than you think necessary
+ . Planned walking breaks are fine. Sunday long run. Distance is the comple
+ te session\, including the gentle opening and finish.\nOnly progress if la
+ st week felt manageable and recovery is normal. Repeat or shorten a week w
+ hen needed. Never make up missed kilometres.\n\nFuelling rehearsal if this
+  run will last roughly 75–90 minutes or longer: practise familiar carboh
+ ydrate\, starting around 30 g/hour and adjusting for tolerance. For exampl
+ e\, a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes 
+ thereafter. Check product labels and follow water instructions\; count car
+ bohydrate from drinks too. This is practice\, not a reason to extend the r
+ un. Plan water access and adjust drinking to thirst\, conditions and your 
+ experience\; do not force fluids.\n\nSummer preparation: choose an earlier
+ /cooler time where practical\, plan water access\, and use comfortable eff
+ ort rather than chasing pace in the heat. Check UV and use sun protection\
+ , including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscree
+ n\, a hat and suitable clothing help\; reapply as directed.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -612,24 +616,26 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:W08: Long run — 14 km\, last 2 at race pace
-DESCRIPTION:Run 14 km: the first 12 at conversational effort\, then the las
- t 2 km at race pace (5:41 /km). The easy part stays\, about 2–4 out of 1
- 0. Start slower than you think necessary. Planned walking breaks are fine.
-  Sunday long run. Distance is the complete session\, including the gentle 
- opening and finish.\nOnly progress if last week felt manageable and recove
- ry is normal. Repeat or shorten a week when needed. Never make up missed k
- ilometres.\n\nFuelling rehearsal if this run will last roughly 75–90 min
- utes or longer: practise familiar carbohydrate\, starting around 30 g/hour
-  and adjusting for tolerance. For example\, a gel containing 20 g carbohyd
- rate at 40 minutes and every 40 minutes thereafter. Check product labels a
- nd follow water instructions\; count carbohydrate from drinks too. This is
-  practice\, not a reason to extend the run. Plan water access and adjust d
- rinking to thirst\, conditions and your experience\; do not force fluids.\
- n\nSummer preparation: choose an earlier/cooler time where practical\, pla
- n water access\, and use comfortable effort rather than chasing pace in th
- e heat. Check UV and use sun protection\, including on cloudy days. Broad-
- spectrum water-resistant SPF30+ sunscreen\, a hat and suitable clothing he
- lp\; reapply as directed.
+DESCRIPTION:GEL PRACTICE: about 1h40. Gel 1 at 40 minutes\, gel 2 at 80 min
+ utes. Half Coach gives a 2-minute heads-up\, then says when. SiS GO Isoton
+ ic needs no water\, so just take it on the move.\n\nRun 14 km: the first 1
+ 2 at conversational effort\, then the last 2 km at race pace (5:41 /km). T
+ he easy part stays\, about 2–4 out of 10. Start slower than you think ne
+ cessary. Planned walking breaks are fine. Sunday long run. Distance is the
+  complete session\, including the gentle opening and finish.\nOnly progres
+ s if last week felt manageable and recovery is normal. Repeat or shorten a
+  week when needed. Never make up missed kilometres.\n\nFuelling rehearsal 
+ if this run will last roughly 75–90 minutes or longer: practise familiar
+  carbohydrate\, starting around 30 g/hour and adjusting for tolerance. For
+  example\, a gel containing 20 g carbohydrate at 40 minutes and every 40 m
+ inutes thereafter. Check product labels and follow water instructions\; co
+ unt carbohydrate from drinks too. This is practice\, not a reason to exten
+ d the run. Plan water access and adjust drinking to thirst\, conditions an
+ d your experience\; do not force fluids.\n\nSummer preparation: choose an 
+ earlier/cooler time where practical\, plan water access\, and use comforta
+ ble effort rather than chasing pace in the heat. Check UV and use sun prot
+ ection\, including on cloudy days. Broad-spectrum water-resistant SPF30+ s
+ unscreen\, a hat and suitable clothing help\; reapply as directed.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -702,25 +708,27 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:W09: Long run — 16 km\, last 3 at race pace
-DESCRIPTION:Run 16 km: the first 13 at conversational effort\, then the las
- t 3 km at race pace (5:41 /km). The easy part stays\, about 2–4 out of 1
- 0. Start slower than you think necessary. Planned walking breaks are fine.
-  Sunday long run. Distance is the complete session\, including the gentle 
- opening and finish. Stop at 2 hours 15 minutes if you reach that before th
- e distance\; do not speed up to reach the distance.\nOnly progress if last
-  week felt manageable and recovery is normal. Repeat or shorten a week whe
- n needed. Never make up missed kilometres.\n\nFuelling rehearsal if this r
- un will last roughly 75–90 minutes or longer: practise familiar carbohyd
- rate\, starting around 30 g/hour and adjusting for tolerance. For example\
- , a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes th
- ereafter. Check product labels and follow water instructions\; count carbo
- hydrate from drinks too. This is practice\, not a reason to extend the run
- . Plan water access and adjust drinking to thirst\, conditions and your ex
- perience\; do not force fluids.\n\nSummer preparation: choose an earlier/c
- ooler time where practical\, plan water access\, and use comfortable effor
- t rather than chasing pace in the heat. Check UV and use sun protection\, 
- including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen\
- , a hat and suitable clothing help\; reapply as directed.
+DESCRIPTION:GEL PRACTICE: about 1h50. Gel 1 at 40 minutes\, gel 2 at 80 min
+ utes. Carry them where you’ll carry them on race day.\n\nRun 16 km: the 
+ first 13 at conversational effort\, then the last 3 km at race pace (5:41 
+ /km). The easy part stays\, about 2–4 out of 10. Start slower than you t
+ hink necessary. Planned walking breaks are fine. Sunday long run. Distance
+  is the complete session\, including the gentle opening and finish. Stop a
+ t 2 hours 15 minutes if you reach that before the distance\; do not speed 
+ up to reach the distance.\nOnly progress if last week felt manageable and 
+ recovery is normal. Repeat or shorten a week when needed. Never make up mi
+ ssed kilometres.\n\nFuelling rehearsal if this run will last roughly 75–
+ 90 minutes or longer: practise familiar carbohydrate\, starting around 30 
+ g/hour and adjusting for tolerance. For example\, a gel containing 20 g ca
+ rbohydrate at 40 minutes and every 40 minutes thereafter. Check product la
+ bels and follow water instructions\; count carbohydrate from drinks too. T
+ his is practice\, not a reason to extend the run. Plan water access and ad
+ just drinking to thirst\, conditions and your experience\; do not force fl
+ uids.\n\nSummer preparation: choose an earlier/cooler time where practical
+ \, plan water access\, and use comfortable effort rather than chasing pace
+  in the heat. Check UV and use sun protection\, including on cloudy days. 
+ Broad-spectrum water-resistant SPF30+ sunscreen\, a hat and suitable cloth
+ ing help\; reapply as directed.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -792,25 +800,27 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:W10: Long run — 18 km\, last 3 at race pace
-DESCRIPTION:Run 18 km: the first 15 at conversational effort\, then the las
- t 3 km at race pace (5:41 /km). The easy part stays\, about 2–4 out of 1
- 0. Start slower than you think necessary. Planned walking breaks are fine.
-  Sunday long run. Distance is the complete session\, including the gentle 
- opening and finish. Stop at 2 hours 15 minutes if you reach that before th
- e distance\; do not speed up to reach the distance.\nOnly progress if last
-  week felt manageable and recovery is normal. Repeat or shorten a week whe
- n needed. Never make up missed kilometres.\n\nFuelling rehearsal if this r
- un will last roughly 75–90 minutes or longer: practise familiar carbohyd
- rate\, starting around 30 g/hour and adjusting for tolerance. For example\
- , a gel containing 20 g carbohydrate at 40 minutes and every 40 minutes th
- ereafter. Check product labels and follow water instructions\; count carbo
- hydrate from drinks too. This is practice\, not a reason to extend the run
- . Plan water access and adjust drinking to thirst\, conditions and your ex
- perience\; do not force fluids.\n\nSummer preparation: choose an earlier/c
- ooler time where practical\, plan water access\, and use comfortable effor
- t rather than chasing pace in the heat. Check UV and use sun protection\, 
- including on cloudy days. Broad-spectrum water-resistant SPF30+ sunscreen\
- , a hat and suitable clothing help\; reapply as directed.
+DESCRIPTION:GEL PRACTICE — RACE REHEARSAL: about 2 hours. Gels at 40\, 80
+  and 120 minutes if you’re still out. Same gels\, same breakfast\, same 
+ kit as race day.\n\nRun 18 km: the first 15 at conversational effort\, the
+ n the last 3 km at race pace (5:41 /km). The easy part stays\, about 2–4
+  out of 10. Start slower than you think necessary. Planned walking breaks 
+ are fine. Sunday long run. Distance is the complete session\, including th
+ e gentle opening and finish. Stop at 2 hours 15 minutes if you reach that 
+ before the distance\; do not speed up to reach the distance.\nOnly progres
+ s if last week felt manageable and recovery is normal. Repeat or shorten a
+  week when needed. Never make up missed kilometres.\n\nFuelling rehearsal 
+ if this run will last roughly 75–90 minutes or longer: practise familiar
+  carbohydrate\, starting around 30 g/hour and adjusting for tolerance. For
+  example\, a gel containing 20 g carbohydrate at 40 minutes and every 40 m
+ inutes thereafter. Check product labels and follow water instructions\; co
+ unt carbohydrate from drinks too. This is practice\, not a reason to exten
+ d the run. Plan water access and adjust drinking to thirst\, conditions an
+ d your experience\; do not force fluids.\n\nSummer preparation: choose an 
+ earlier/cooler time where practical\, plan water access\, and use comforta
+ ble effort rather than chasing pace in the heat. Check UV and use sun prot
+ ection\, including on cloudy days. Broad-spectrum water-resistant SPF30+ s
+ unscreen\, a hat and suitable clothing help\; reapply as directed.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -875,23 +885,25 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:W11: Long run — 12 km easy
-DESCRIPTION:Run 12 km at conversational effort\, about 2–4 out of 10. Sta
- rt slower than you think necessary. Planned walking breaks are fine. Sunda
- y long run. Distance is the complete session\, including the gentle openin
- g and finish.\nOnly progress if last week felt manageable and recovery is 
- normal. Repeat or shorten a week when needed. Never make up missed kilomet
- res.\n\nFuelling rehearsal if this run will last roughly 75–90 minutes o
- r longer: practise familiar carbohydrate\, starting around 30 g/hour and a
- djusting for tolerance. For example\, a gel containing 20 g carbohydrate a
- t 40 minutes and every 40 minutes thereafter. Check product labels and fol
- low water instructions\; count carbohydrate from drinks too. This is pract
- ice\, not a reason to extend the run. Plan water access and adjust drinkin
- g to thirst\, conditions and your experience\; do not force fluids.\n\nSum
- mer preparation: choose an earlier/cooler time where practical\, plan wate
- r access\, and use comfortable effort rather than chasing pace in the heat
- . Check UV and use sun protection\, including on cloudy days. Broad-spectr
- um water-resistant SPF30+ sunscreen\, a hat and suitable clothing help\; r
- eapply as directed.
+DESCRIPTION:GEL PRACTICE: about 85 minutes. Gel 1 at 40 minutes\, gel 2 at 
+ 80 minutes if still running. Last chance to confirm everything sits well.\
+ n\nRun 12 km at conversational effort\, about 2–4 out of 10. Start slowe
+ r than you think necessary. Planned walking breaks are fine. Sunday long r
+ un. Distance is the complete session\, including the gentle opening and fi
+ nish.\nOnly progress if last week felt manageable and recovery is normal. 
+ Repeat or shorten a week when needed. Never make up missed kilometres.\n\n
+ Fuelling rehearsal if this run will last roughly 75–90 minutes or longer
+ : practise familiar carbohydrate\, starting around 30 g/hour and adjusting
+  for tolerance. For example\, a gel containing 20 g carbohydrate at 40 min
+ utes and every 40 minutes thereafter. Check product labels and follow wate
+ r instructions\; count carbohydrate from drinks too. This is practice\, no
+ t a reason to extend the run. Plan water access and adjust drinking to thi
+ rst\, conditions and your experience\; do not force fluids.\n\nSummer prep
+ aration: choose an earlier/cooler time where practical\, plan water access
+ \, and use comfortable effort rather than chasing pace in the heat. Check 
+ UV and use sun protection\, including on cloudy days. Broad-spectrum water
+ -resistant SPF30+ sunscreen\, a hat and suitable clothing help\; reapply a
+ s directed.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -938,14 +950,19 @@ SEQUENCE:5
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:RACE DAY — Hamilton Half Marathon\, 8:00am
-DESCRIPTION:Sunday 14 March 2027. Start comfortably\; use your rehearsed ru
- n/walk strategy if helpful. Use familiar shoes\, breakfast and fuelling. S
- tart 8:00am at Hamilton Gardens\, Hamilton. Check the organiser’s websit
- e for registration\, race-pack pickup and any changes. The calendar entry 
- is not a race registration.\n\nHold back over the opening kilometres\, usi
- ng comfortable effort rather than following faster runners. Use only the f
- ood\, drink and run/walk pattern rehearsed in training. Confirm the organi
- ser’s aid-station locations\, available supplies and cutoff beforehand.
+DESCRIPTION:GELS ON RACE DAY: gel 1 at 40 minutes\, gel 2 at 80 minutes —
+  Half Coach tells you when\, with a 2-minute heads-up. Optional gel 3 arou
+ nd 1:50 only if you practised taking three. SiS GO Isotonic needs no water
+ \, so take it on time rather than waiting for a drink station. Still drink
+  to thirst at the stations. Only use the gel you trained with.\n\nSunday 1
+ 4 March 2027. Start comfortably\; use your rehearsed run/walk strategy if 
+ helpful. Use familiar shoes\, breakfast and fuelling. Start 8:00am at Hami
+ lton Gardens\, Hamilton. Check the organiser’s website for registration\
+ , race-pack pickup and any changes. The calendar entry is not a race regis
+ tration.\n\nHold back over the opening kilometres\, using comfortable effo
+ rt rather than following faster runners. Use only the food\, drink and run
+ /walk pattern rehearsed in training. Confirm the organiser’s aid-station
+  locations\, available supplies and cutoff beforehand.
 LOCATION:Hamilton Gardens\, Hamilton
 TRANSP:TRANSPARENT
 END:VEVENT
